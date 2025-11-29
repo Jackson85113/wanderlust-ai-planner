@@ -1,0 +1,7 @@
+{
+  "name": "Wanderlust AI Planner",
+  "description": "구조화된 계획을 위한 Gemini 2.5 Flash와 실시간 여행 조언을 위한 Google Search Grounding을 사용하는 스마트 여행 일정 생성기입니다.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
